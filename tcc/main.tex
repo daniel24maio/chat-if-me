@@ -337,10 +337,10 @@ O assistente virtual foi disponibilizado em ambiente web (\texttt{https://chat.d
   % Escala: 0% a 60% = 6.00 cm (1% = 0.10 cm)
   \foreach \p in {0, 15, 30, 45, 60} {
     \pgfmathsetmacro{\xpos}{\p * 0.10}
-    \draw[gridgray, dashed, line width=0.45pt] (\xpos, 0.35) -- (\xpos, -2.55);
-    \node[anchor=north, font=\sffamily\scriptsize, text=black!65] at (\xpos, -2.60) {\p\%};
+    \draw[gridgray, dashed, line width=0.45pt] (\xpos, 0.35) -- (\xpos, -2.30);
+    \node[anchor=north, font=\sffamily\scriptsize, text=black!65] at (\xpos, -2.35) {\p\%};
   }
-  \draw[black!60, line width=0.6pt] (0, 0.35) -- (0, -2.55);
+  \draw[black!60, line width=0.6pt] (0, 0.35) -- (0, -2.30);
 
   \newcommand{\barraprof}[4]{
     \node[anchor=east, font=\sffamily\footnotesize, text=black!85] at (-0.20, #1) {#2};
@@ -350,23 +350,23 @@ O assistente virtual foi disponibilizado em ambiente web (\texttt{https://chat.d
   }
 
   \barraprof{0.00}{Estudantes de Graduação}{50.2}{50,2\% (146)}
-  \barraprof{-0.58}{Estudantes de Cursos Técnicos}{19.9}{19,9\% (58)}
-  \barraprof{-1.16}{Acessos Iniciais (Sem Filtro)}{17.2}{17,2\% (50)}
-  \barraprof{-1.74}{Técnicos Administrativos (TAEs)}{6.5}{6,5\% (19)}
-  \barraprof{-2.32}{Docentes}{6.2}{6,2\% (18)}
+  \barraprof{-0.52}{Estudantes de Cursos Técnicos}{19.9}{19,9\% (58)}
+  \barraprof{-1.04}{Acessos Iniciais (Sem Filtro)}{17.2}{17,2\% (50)}
+  \barraprof{-1.56}{Técnicos Administrativos (TAEs)}{6.5}{6,5\% (19)}
+  \barraprof{-2.08}{Docentes}{6.2}{6,2\% (18)}
 
   % =========================================================================
   % PAINEL (b): TEMAS MAIS CONSULTADOS
   % =========================================================================
-  \fill[intbg, draw=intbar, line width=0.6pt, rounded corners=2pt] (-4.90, -3.35) rectangle (7.80, -2.83);
-  \node[anchor=center, font=\sffamily\footnotesize\bfseries, text=intbar!85!black] at (1.45, -3.09) {(b) Principais Temas Acadêmicos Consultados ($N = 291$)};
+  \fill[intbg, draw=intbar, line width=0.6pt, rounded corners=2pt] (-4.90, -3.60) rectangle (7.80, -3.08);
+  \node[anchor=center, font=\sffamily\footnotesize\bfseries, text=intbar!85!black] at (1.45, -3.34) {(b) Principais Temas Acadêmicos Consultados ($N = 291$)};
 
   \foreach \p in {0, 15, 30, 45, 60} {
     \pgfmathsetmacro{\xpos}{\p * 0.10}
-    \draw[gridgray, dashed, line width=0.45pt] (\xpos, -3.50) -- (\xpos, -7.00);
-    \node[anchor=north, font=\sffamily\scriptsize, text=black!65] at (\xpos, -7.05) {\p\%};
+    \draw[gridgray, dashed, line width=0.45pt] (\xpos, -3.75) -- (\xpos, -6.92);
+    \node[anchor=north, font=\sffamily\scriptsize, text=black!65] at (\xpos, -6.97) {\p\%};
   }
-  \draw[black!60, line width=0.6pt] (0, -3.50) -- (0, -7.00);
+  \draw[black!60, line width=0.6pt] (0, -3.75) -- (0, -6.92);
 
   \newcommand{\barraint}[4]{
     \node[anchor=east, font=\sffamily\footnotesize, text=black!85] at (-0.20, #1) {#2};
@@ -375,12 +375,12 @@ O assistente virtual foi disponibilizado em ambiente web (\texttt{https://chat.d
     \node[anchor=west, font=\sffamily\footnotesize, text=black!90] at ({\wbar + 0.12}, #1) {\textbf{#4}};
   }
 
-  \barraint{-3.85}{Dúvidas Acadêmicas Gerais}{27.1}{27,1\% (79)}
-  \barraint{-4.43}{Informações sobre Cursos}{16.5}{16,5\% (48)}
-  \barraint{-5.01}{Matrizes e Carga Horária}{14.8}{14,8\% (43)}
-  \barraint{-5.59}{Infraestrutura e Setores}{8.6}{8,6\% (25)}
-  \barraint{-6.17}{Saudações Iniciais}{8.2}{8,2\% (24)}
-  \barraint{-6.75}{Normas de Estágio e TCC}{6.2}{6,2\% (18)}
+  \barraint{-4.08}{Dúvidas Acadêmicas Gerais}{27.1}{27,1\% (79)}
+  \barraint{-4.60}{Informações sobre Cursos}{16.5}{16,5\% (48)}
+  \barraint{-5.12}{Matrizes e Carga Horária}{14.8}{14,8\% (43)}
+  \barraint{-5.64}{Infraestrutura e Setores}{8.6}{8,6\% (25)}
+  \barraint{-6.16}{Saudações Iniciais}{8.2}{8,2\% (24)}
+  \barraint{-6.68}{Normas de Estágio e TCC}{6.2}{6,2\% (18)}
 \end{tikzpicture}%
 }
 
